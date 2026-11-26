@@ -12,7 +12,7 @@ Local HTML proposal based on the supplied Polish design. The help pages reuse th
 
 The green DOŁĄCZ button links to **https://tkiosk.co/Rkab**, as requested. The local page does not submit a phone number or simulate activation. The remote short link's behavior and billing flow are controlled by its provider and were not tested. Email links open the visitor's email application. The withdrawal page supports a text download and printing.
 
-The supplied full `The Kiosk Magazines` logo is used on all footer/help pages; the landing retains its supplied hero unchanged. Price is displayed next to the shortcode inside the SMS panel, at 65% or more of the shortcode font size, following article 341 of the Polish Electronic Communications Law.
+The supplied full `The Kiosk Magazines` logo is used on all footer/help pages; the landing retains its supplied hero unchanged. At the user's request, the price is small and directly below the main button, matching the supplied PNG. The duplicate large price has been removed from the SMS panel. This visual preference does not satisfy the previously checked 60% price-to-shortcode size ratio with the current large shortcode; resolve the final required disclosure layout with Mobiltek before publication.
 
 ## Offer data - one place to edit
 
