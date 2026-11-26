@@ -1,0 +1,14 @@
+THE KIOSK POLSKA - ONE-OFF PREMIUM SMS - DRAFT FOR MOBILTEK
+
+All unresolved offer fields must be completed before use. This is sample copy, not a live SMS integration.
+
+MO (customer sends):
+KIOSK -> XXXY
+
+Offer / price disclosure before paid SMS:
+The Kiosk. Wyślij KIOSK na XXXY. Cena jednego SMS Premium: XX PLN z VAT. Dostęp: XX. Zakup jednorazowy, bez subskrypcji. Dostawca: MOBYRION SAS. Kontakt: support@thekiosk.com, tel. XX. Regulamin: [TERMS_URL].
+
+MT confirmation (provider must validate actual delivery and charging flow):
+The Kiosk: potwierdzamy zakup jednorazowy za XX PLN z VAT. Okres dostępu: XX od udostępnienia dostępu. Twój dostęp: [ACCESS_URL_OR_CODE]. Bez automatycznego odnowienia. MOBYRION SAS. Pomoc: support@thekiosk.com, tel. XX. Warunki zakupu i prawa konsumenta: [DURABLE_CONFIRMATION_URL_OR_ATTACHMENT].
+
+Do not infer withdrawal consent from sending KIOSK. Capture any legally required express consent and acknowledgement separately, with durable evidence and confirmation; otherwise preserve withdrawal rights. A mutable public terms link alone may not be a durable medium. Confirm access period, tariff, shortcode, keyword, supported operators and UKE registration with Mobiltek.

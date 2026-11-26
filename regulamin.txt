@@ -1,0 +1,73 @@
+﻿THE KIOSK - REGULAMIN
+
+Wersja: 26 listopada 2026 r.
+Regulamin dotyczy jednorazowej usługi The Kiosk oferowanej konsumentom w Polsce i opłacanej przez SMS Premium.
+
+1. Dostawca i kontakt
+Stroną umowy o dostęp do The Kiosk oraz dostawcą dodatkowego świadczenia jest MOBYRION SAS. Reklamacje dotyczące treści i dostępu należy kierować do tego podmiotu.
+Dostawca usługi
+MOBYRION SAS
+Forma prawna
+SAS – société par actions simplifiée, spółka prawa francuskiego
+Siedziba i adres korespondencyjny
+14 bis rue Daru, 75008 Paris, Francja
+Rejestr przedsiębiorców
+RCS Paris 934 316 720
+SIREN
+934 316 720
+SIRET
+93431672000010
+Numer VAT UE
+FR51934316720
+Kapitał zakładowy
+1 000 EUR
+Prezes
+Michel Guillemot
+E-mail
+support@thekiosk.com
+Telefon kontaktowy
+XX
+
+2. Przedmiot usługi
+The Kiosk udostępnia katalog ponad 130 cyfrowych gazet i czasopism o różnorodnej tematyce. Zakup zapewnia osobisty, niewyłączny i nieprzenoszalny dostęp do dostępnych publikacji przez wskazany okres. Podgląd okładek ma charakter prezentacyjny; dostępne tytuły i wydania są widoczne w katalogu.
+
+3. Cena, okres dostępu i model płatności
+Cena: XX PLN (z VAT) za jeden SMS Premium.
+Okres dostępu: XX.
+Treść SMS: KIOSK. Numer: XXXY.
+Zakup jednorazowy. Bez subskrypcji i automatycznego odnowienia.
+
+Nie ma opłat cyklicznych. Dostęp wygasa po upływie zakupionego okresu i nie przedłuża się automatycznie. Każdy kolejny zakup wymaga nowego, świadomego zamówienia. Nie trzeba wysyłać SMS STOP ani anulować subskrypcji.
+Opłatę za SMS Premium rozlicza operator komórkowy na rachunku abonenta albo pobiera z salda prepaid. Numer musi mieć możliwość korzystania z usług Premium i odpowiednie środki lub limit. Korzystanie z internetu może powodować odrębne opłaty według taryfy operatora.
+
+4. Zamówienie i otrzymanie dostępu
+Przed złożeniem zamówienia użytkownik zapoznaje się z opisem usługi, łączną ceną, okresem dostępu i Regulaminem. Zamówienie składa przez ręczne wysłanie SMS o treści KIOSK na numer XXXY. Wysłanie wiadomości oznacza zamówienie z obowiązkiem zapłaty wskazanej ceny. Otwarcie strony nie stanowi płatnego zamówienia. Przycisk DOŁĄCZ prowadzi do dalszego etapu obsługi pod adresem https://tkiosk.co/Rkab; zasady płatnego zamówienia pozostają takie, jak wskazano powyżej.
+Po obsłużeniu prawidłowego zamówienia użytkownik otrzymuje SMS z instrukcją dostępu. Potwierdzenie umowy powinno obejmować warunki zakupu na trwałym nośniku. Okres dostępu liczony jest od udostępnienia dostępu. W razie braku wiadomości lub problemu z dostępem należy skontaktować się z obsługą klienta. Użytkownik musi być uprawniony do rozporządzania numerem i ponoszenia opłat albo mieć zgodę osoby odpowiedzialnej za rachunek.
+
+5. Wymagania techniczne i korzystanie
+Do odczytu publikacji potrzebne są urządzenie z dostępem do internetu oraz aktualna przeglądarka obsługująca HTML5 i JavaScript. Do zamówienia niezbędny jest polski numer komórkowy obsługujący daną usługę SMS Premium. Dostępność zależy także od ustawień i blokad operatora. Nie należy przesyłać innym osobom otrzymanego kodu lub indywidualnego linku dostępowego.
+
+6. Odstąpienie od umowy
+Konsument może odstąpić od umowy zawartej na odległość w ciągu 14 dni od dnia jej zawarcia, bez podawania przyczyny, z zastrzeżeniem ustawowych wyjątków opisanych poniżej.
+Wyślij jednoznaczne oświadczenie na adres support@thekiosk.com albo pocztą: MOBYRION SAS, 14 bis rue Daru, 75008 Paris, Francja. Wystarczy wysłać oświadczenie przed upływem terminu. Skorzystanie z formularza jest dobrowolne.
+W przypadku płatnych treści cyfrowych niedostarczanych na nośniku materialnym utrata prawa odstąpienia wymaga uprzedniej wyraźnej zgody na rozpoczęcie dostarczania przed upływem terminu, przyjęcia do wiadomości utraty tego prawa i otrzymania potwierdzenia zawarcia umowy na trwałym nośniku. Sam zakup lub skorzystanie z dostępu nie zastępuje tych warunków.
+Po skutecznym odstąpieniu zwrot należnych płatności nastąpi niezwłocznie, najpóźniej w ciągu 14 dni od otrzymania oświadczenia, tą samą metodą płatności, chyba że konsument zgodzi się na inną bezpłatną metodę. Prawo do reklamacji pozostaje niezależne od prawa odstąpienia.
+Instrukcja i wzór oświadczenia o odstąpieniu.
+
+7. Reklamacje i zgodność z umową
+Reklamację dotyczącą dostępu, treści lub zamówienia można przesłać e-mailem na support@thekiosk.com lub listownie na adres dostawcy. Warto podać numer telefonu użyty do zamówienia, datę i opis problemu, żądanie oraz sposób kontaktu. Brak dokumentu zakupu nie wyklucza zgłoszenia, jeżeli transakcję można ustalić inaczej.
+Dostawca odpowiada konsumentowi w ciągu 14 dni od otrzymania reklamacji na papierze lub innym trwałym nośniku, np. e-mailem. Brak odpowiedzi w tym terminie oznacza uznanie reklamacji, chyba że szczególny przepis przewiduje inaczej.
+W przypadku niedostarczenia treści można zażądać ich dostarczenia. Przy niezgodności treści cyfrowych lub usługi cyfrowej z umową konsument może żądać doprowadzenia do zgodności, a w przypadkach określonych prawem obniżenia ceny lub odstąpienia od umowy. Regulamin nie ogranicza ustawowej odpowiedzialności dostawcy. Zastrzeżenia do rozliczeń operatora można zgłaszać także operatorowi; nie wyłącza to reklamacji do dostawcy.
+
+8. Własność intelektualna
+Prawa do publikacji, okładek, znaków i materiałów należą do ich uprawnionych właścicieli. Dostęp służy prywatnemu, niekomercyjnemu korzystaniu. Nie daje prawa do rozpowszechniania publikacji ani udostępniania kodów osobom trzecim, z zachowaniem dozwolonego użytku wynikającego z prawa.
+
+9. Prawo właściwe i rozstrzyganie sporów
+Do umów z konsumentami zamieszkałymi w Polsce stosuje się prawo polskie. Żadne postanowienie Regulaminu nie pozbawia konsumenta bezwzględnie obowiązującej ochrony.
+Spory rozpoznają sądy właściwe według obowiązujących przepisów. Konsument może dochodzić roszczeń przed właściwym sądem w Polsce, w tym sądem swojego miejsca zamieszkania, gdy przepisy to przewidują. Regulamin nie ustanawia wyłącznej właściwości sądów francuskich.
+Pomoc można uzyskać u miejskiego lub powiatowego rzecznika konsumentów albo w Europejskim Centrum Konsumenckim. Informacje o pozasądowych sposobach rozwiązywania sporów: UOKiK. Skorzystanie z pomocy nie odbiera prawa do sądu.
+
+10. Wersja Regulaminu i dokumenty
+Do zakupu stosuje się cenę, okres dostępu i Regulamin przedstawione przy składaniu danego zamówienia. Zmiany dotyczące przyszłych ofert nie zmieniają już zawartej umowy.
+Informacje o ochronie danych osobowych znajdują się w Polityce prywatności.
+Pobierz RegulaminFormularz odstąpienia

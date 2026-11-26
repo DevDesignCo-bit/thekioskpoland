@@ -1,0 +1,22 @@
+{
+  "service_name": "The Kiosk",
+  "price_including_vat": "XX",
+  "currency": "PLN",
+  "access_period": "XX",
+  "keyword": "KIOSK",
+  "shortcode": "XXXY",
+  "payment_model": "one-off-premium-sms",
+  "support_email": "support@thekiosk.com",
+  "support_phone": "XX",
+  "provider_name": "MOBYRION SAS",
+  "provider_address": "14 bis rue Daru, 75008 Paris, Francja",
+  "company_register": "RCS Paris 934 316 720",
+  "siren": "934 316 720",
+  "siret": "93431672000010",
+  "vat_number": "FR51934316720",
+  "share_capital": "1 000 EUR",
+  "president": "Michel Guillemot",
+  "content_url": "https://thekiosk.store/",
+  "version_date": "26 listopada 2026 r.",
+  "cta_url": "https://tkiosk.co/Rkab"
+}
